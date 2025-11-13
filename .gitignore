@@ -1,0 +1,35 @@
+# Dependencies
+# پوشه اصلی وابستگی‌های پروژه که حجیم است و نباید ردیابی شود
+node_modules/
+/npm-debug.log
+/yarn-debug.log
+/yarn-error.log
+
+# Build/Dist
+# پوشه‌هایی که خروجی فرآیند ساخت (Build) یا کامپایل پروژه هستند
+/dist/
+/build/
+/out/
+/output/
+
+# Environment Variables (اطلاعات حساس)
+# فایل‌هایی که شامل اطلاعات حساس مثل کلیدهای API، رمز عبور دیتابیس و ... هستند
+.env
+.env.local
+.env.*.local
+
+# Editor/OS Temporary Files
+# فایل‌های موقتی که توسط ویرایشگرها یا سیستم عامل تولید می‌شوند
+.DS_Store          # برای کاربران macOS
+.idea/             # برای کاربران IntelliJ/WebStorm
+.vscode/           # برای کاربران VS Code (اگر تنظیمات خاصی در آن نیست)
+*.swp              # فایل‌های موقتی Vim
+
+# Logs
+logs/
+*.log
+
+# Naming Convention:
+# - خطوطی که با # شروع می‌شوند، کامنت (توضیحات) هستند.
+# - / در انتهای یک اسم (مثل node_modules/) به Git می‌گوید که این یک **پوشه** است.
+# - / در ابتدای یک اسم (مثل /dist/) به Git می‌گوید که آن پوشه فقط در **ریشه پروژه** نادیده گرفته شود.
